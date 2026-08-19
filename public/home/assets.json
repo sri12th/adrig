@@ -1,0 +1,58 @@
+{
+  "hero": {
+    "video": "/home/hero/hero-business-film.mp4",
+    "poster": "/home/hero/hero-business-film-poster.jpg",
+    "description": "High-resolution corporate operations video with dark gradient mask",
+    "aspectRatio": "16:9"
+  },
+  "memes": [
+    {
+      "id": "support-overload",
+      "image": "/home/memes/meme-support-chaos.jpg",
+      "dialogue": "How many times did we answer this today?",
+      "caption": "Support teams copy-pasting the same answers endlessly.",
+      "aspectRatio": "4:3"
+    },
+    {
+      "id": "scattered-leads",
+      "image": "/home/memes/meme-scattered-leads.jpg",
+      "dialogue": "Lost between WhatsApp, inbox and CRM.",
+      "caption": "Potential clients slipping through communication gaps.",
+      "aspectRatio": "4:3"
+    },
+    {
+      "id": "manual-handoffs",
+      "image": "/home/memes/meme-manual-handoffs.jpg",
+      "dialogue": "We are the API between our tools.",
+      "caption": "Human operators acting as human bridges between software.",
+      "aspectRatio": "4:3"
+    },
+    {
+      "id": "multi-system-sync",
+      "image": "/home/memes/meme-multi-system-sync.jpg",
+      "dialogue": "One update. Five systems. Perfect.",
+      "caption": "Single operational updates requiring 5 manual database entries.",
+      "aspectRatio": "4:3"
+    },
+    {
+      "id": "disconnected-tco",
+      "image": "/home/memes/meme-disconnected-tco.jpg",
+      "dialogue": "Paying for 12 tools while work stays manual.",
+      "caption": "High platform subscription fees without operational automation.",
+      "aspectRatio": "4:3"
+    }
+  ],
+  "products": {
+    "rbms": "/services/SoftwareDevelopment.png",
+    "billsapp": "/services/Workflow_Automation.png",
+    "aladdyn": "/services/Ai_Automation.png",
+    "trackOn": "/services/Data_Analysis_Section.png",
+    "dagala": "/services/LLM_Development.png",
+    "aiRuleClarifier": "/services/Ai_consultation.png"
+  },
+  "caseStudies": {
+    "southernRailways": "/case-studies/ChatGPT Image Aug 17, 2026, 10_36_32 AM (1).png",
+    "aiRuleClarifier": "/case-studies/ChatGPT Image Aug 17, 2026, 10_36_34 AM (2).png",
+    "trackon": "/case-studies/ChatGPT Image Aug 17, 2026, 10_36_34 AM (3).png"
+  }
+}

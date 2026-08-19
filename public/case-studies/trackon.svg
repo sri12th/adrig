@@ -1,0 +1,15 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#F7F9FC"/>
+  <path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M0 600H1200M0 700H1200M100 0V800M200 0V800M300 0V800M400 0V800M500 0V800M600 0V800M700 0V800M800 0V800M900 0V800M1000 0V800M1100 0V800" stroke="#D9E2EE" opacity=".7"/>
+  <path d="M118 562C290 450 390 520 520 410C647 301 765 377 1088 210" stroke="#0B213F" stroke-width="18" stroke-linecap="round"/>
+  <path d="M118 562C290 450 390 520 520 410C647 301 765 377 1088 210" stroke="#EAF2FF" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 28"/>
+  <path d="M118 562C290 450 390 520 520 410C647 301 765 377 1088 210" stroke="#1463FF" stroke-width="7" stroke-linecap="round" stroke-dasharray="90 410"/>
+  <g fill="#FFF" stroke="#1463FF" stroke-width="3"><circle cx="192" cy="516" r="17"/><circle cx="520" cy="410" r="17"/><circle cx="805" cy="337" r="17"/><circle cx="1042" cy="238" r="17"/></g>
+  <g fill="#1463FF"><circle cx="192" cy="516" r="6"/><circle cx="520" cy="410" r="6"/><circle cx="805" cy="337" r="6"/><circle cx="1042" cy="238" r="6"/></g>
+  <rect x="155" y="160" width="270" height="148" rx="24" fill="#FFF" stroke="#D9E2EE" stroke-width="2"/>
+  <path d="M195 255H252V213H309V274H374" stroke="#1463FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="195" cy="255" r="8" fill="#1463FF"/><circle cx="252" cy="213" r="8" fill="#1463FF"/><circle cx="309" cy="274" r="8" fill="#1463FF"/><circle cx="374" cy="274" r="8" fill="#1463FF"/>
+  <text x="155" y="348" fill="#52627A" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">LIVE POSITION</text>
+  <text x="148" y="670" fill="#0B213F" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700">ONE OPERATIONAL BACKBONE.</text>
+  <text x="148" y="715" fill="#52627A" font-family="Inter, Arial, sans-serif" font-size="24">Tracking that turns movement into visibility.</text>
+</svg>

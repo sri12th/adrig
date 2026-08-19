@@ -1,0 +1,17 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#F7F9FC"/>
+  <path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200M0 400H1200M0 480H1200M0 560H1200M0 640H1200M0 720H1200M80 0V800M160 0V800M240 0V800M320 0V800M400 0V800M480 0V800M560 0V800M640 0V800M720 0V800M800 0V800M880 0V800M960 0V800M1040 0V800M1120 0V800" stroke="#D9E2EE" stroke-width="1" opacity=".7"/>
+  <rect x="148" y="180" width="370" height="410" rx="24" fill="#FFF" stroke="#D9E2EE" stroke-width="2"/>
+  <path d="M188 258H476M188 300H398M188 342H452M188 384H364M188 426H438" stroke="#A9C8FF" stroke-width="10" stroke-linecap="round"/>
+  <rect x="188" y="222" width="144" height="14" rx="7" fill="#0B213F"/>
+  <circle cx="477" cy="258" r="7" fill="#1463FF"/>
+  <path d="M518 385C596 385 603 279 682 279H735" stroke="#1463FF" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <circle cx="730" cy="279" r="14" fill="#1463FF"/><circle cx="730" cy="279" r="31" stroke="#A9C8FF" stroke-width="2"/>
+  <rect x="738" y="175" width="310" height="258" rx="28" fill="#0B213F"/>
+  <path d="M786 251C786 226 806 206 831 206H957C982 206 1002 226 1002 251V320C1002 345 982 365 957 365H878L831 400V365C806 365 786 345 786 320V251Z" fill="#F3F7FF"/>
+  <path d="M836 263H949M836 300H917" stroke="#1463FF" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="996" cy="519" r="62" fill="#EAF2FF" stroke="#1463FF" stroke-width="2"/>
+  <path d="M968 520L988 540L1028 496" stroke="#1463FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="148" y="650" fill="#52627A" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">RAIL RULEBOOK</text>
+  <text x="738" y="470" fill="#0B213F" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">CLEAR, CONSISTENT ANSWERS</text>
+</svg>
